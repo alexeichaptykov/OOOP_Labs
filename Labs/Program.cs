@@ -11,8 +11,10 @@ namespace Labs
             person1.Print();
             person2.Print();
 
+
             // Иначе консоль закрывается до того как пользователь ее прочитает
             System.Console.ReadKey();
+
         }
     }
 }
