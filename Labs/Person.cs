@@ -42,14 +42,6 @@ namespace Labs
             Gender = gender;
         }
 
-        /// <summary>
-        /// Выводим информацию
-        /// </summary>
-        public void Print()
-        {
-            string genderText = Gender == Gender.Male ? "мужской" : "женский";
-            System.Console.WriteLine(
-                $"{Name} {Surname}, возраст: {Age}, пол: {genderText}");
-        }
+
     }
 }
